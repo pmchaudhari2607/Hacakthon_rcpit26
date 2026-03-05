@@ -1,1 +1,1 @@
-# Hacakthon_rcpit26
+This is our MedIntel Project
